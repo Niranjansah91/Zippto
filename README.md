@@ -1,5 +1,5 @@
 # 🦉 Zippto Night Owl — Are Midnight Deliveries Worth It?
-
+![Power BI Dashboard](https://github.com/Niranjansah91/Zippto/blob/main/Screenshot%202026-12-26%20150954.png?raw=true)
 ## 1. About the Project
 Zippto Night Owl is a data analytics project that evaluates the profitability of late-night grocery deliveries (12 AM–4 AM IST) and investigates whether free delivery improves customer engagement and repeat orders.
 
